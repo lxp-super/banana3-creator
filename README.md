@@ -11,7 +11,8 @@
 
 Token 与配置仅保存在本机浏览器 `localStorage`，不会上传到第三方。
 
----
+推荐中转站：[https://api.juhe.online](https://api.juhe.online)，已对接“gemini-nano-banana-3”，兼容 OpenAI Images 与 Google 原生。
+
 
 ## 界面预览
 
