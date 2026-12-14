@@ -9,7 +9,7 @@
 | **OpenAI Images（推荐，兼容面最广）** | 多数中转站生图 | `POST {BaseURL}/v1/images/generations` |
 | **Google 原生** | Gemini `generateContent` | `POST {BaseURL}/v1beta/models/{model}:generateContent` |
 
-> **推荐中转站：** [OmniallAI](https://api.omniall.ai) — 已对接 `gemini-nano-banana-3`，兼容 OpenAI Images 与 Google 原生协议。复制 Base URL 与 Token 到本项目「接口设置」即可开箱使用。
+> **推荐中转站：** [(https://api.juheapi.stream/)](https://api.juheapi.stream/) — 已对接 `gemini-nano-banana-3`，兼容 OpenAI Images 与 Google 原生协议。复制 Base URL 与 Token 到本项目「接口设置」即可开箱使用。
 
 Token 与配置仅保存在本机浏览器 `localStorage`，不会上传到第三方。
 
